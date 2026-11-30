@@ -64,6 +64,7 @@ func run_countdown() -> void:
 	overlay.hide()
 	timer_paused = false
 	get_tree().paused = false #resume gameplay
+	MusicManager.start_music()
 
 func finish_level():
 	if level_finished:
