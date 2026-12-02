@@ -5,9 +5,9 @@ const WORLD_2 = preload("res://assets/world2theme.wav")
 const WORLD_3 = preload("res://assets/world3-theme.wav")
 
 #feel free to change these (lower volume by lowering float value)
-@export_range(-15.0, 0.0, 1.0) var world1volume: float = -10.0
-@export_range(-15.0, 0.0, 1.0) var world2volume: float = 0.0
-@export_range(-15.0, 0.0, 1.0) var world3volume: float = -8.0
+@export_range(-15.0, 0.0, 1.0) var world1volume: float = -8.0
+@export_range(-15.0, 0.0, 1.0) var world2volume: float = -6.0
+@export_range(-15.0, 0.0, 1.0) var world3volume: float = -11.0
 
 func _ready() -> void:
 	get_tree().scene_changed.connect(_on_scene_changed)
